@@ -3,7 +3,7 @@
 - [x] 01 The Tortoise and the Hare (Perry 226) — posted 2026-11-17
 - [x] 02 The Lion and the Mouse (Perry 150) — YouTube scheduled 2026-11-21 / 2026-11-22
 - [x] 03 The North Wind and the Sun (Perry 46) — YouTube scheduled 2026-11-28 / 2026-11-29
-- [ ] 04 The Ant and the Grasshopper (Perry 373)
+- [x] 04 The Ant and the Grasshopper (Perry 373) — YouTube scheduled 2026-12-05 / 2026-12-06
 - [ ] 05 The Fox and the Crow (Perry 124)
 - [ ] 06 The Fox and the Stork (Perry 426)
 - [ ] 07 The Town Mouse and the Country Mouse (Perry 352)
